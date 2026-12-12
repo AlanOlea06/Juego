@@ -1,4 +1,4 @@
-# Juego (Proyecto en Godot 4.7 - 2D)
+# Juego (Proyecto en Godot 4.8 - 2D)
 
 Este documento explica de forma sencilla cómo usar **GitHub** para descargar el proyecto, recibir los cambios nuevos y subir los tuyos.
 
